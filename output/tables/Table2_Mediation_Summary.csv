@@ -1,0 +1,5 @@
+Response,Term,Estimate,Statistic,p-value,Sig
+Vibrio ~ Temperature + Treatments,Internal temperature,0.127,t(9.1) = 1.24,0.247,
+Vibrio ~ Temperature + Treatments,Shore height1,-0.109,t(7.8) = -0.52,0.620,
+Vibrio ~ Temperature + Treatments,Tile colour1,0.152,t(4.5) = 1.10,0.327,
+Vibrio ~ Temperature + Treatments,ShellTile colour1,-0.197,t(21.0) = -1.47,0.155,
