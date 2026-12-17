@@ -1,20 +1,20 @@
 
 Structure:
 .
-├── data/                       # Raw input CSV datasets 
-│   ├── Tiletemps.csv           # Substrate tile surface temperatures
-│   ├── Oystertemps.csv         # Oyster external shell & internal tissue temperatures
-│   ├── Vib16S2.csv             # qPCR copy numbers and Cq values (16S, Vibrio, tlh, tdh, trh)
-│   └── MPN.csv                 # Culturable Vibrio MPN/g assay data
-├── scripts/                    # Numbered analysis scripts (run in order)
-│   ├── 01_TileTemperatures.R   # Tile surface temperature ANOVA & Thermal Figure Panel A
-│   ├── 02_oyster_temperature.R # Oyster temperature LMMs, EMMs, & primary Thermal Figure assembly
-│   ├── 03_vibrio_models.R      # qPCR LMMs, thermal mediation, & Vibrio Figure assembly
-│   ├── 04_mpn_culturome.R      # Firth's penalized logistic regression for MPN saturation
-│   └── 05_master_tables.R      # Aggregates model outputs into summary tables
-└── output/                     # Generated figures, tables, and .rds objects
-    ├── figures/                # High-resolution (600 dpi) TIFF manuscript figures
-    ├── tables/                 # Formatted CSV summary tables
-    └── rds/                    # Intermediate ggplot and stats objects
+├── data/                           # Raw input CSV datasets 
+│   ├── Tiletemps.csv               # Substrate tile surface temperatures
+│   ├── Oystertemps.csv             # Oyster external shell & internal tissue temperatures
+│   ├── Vib16S2.csv                 # qPCR copy numbers and Cq values (16S, Vibrio, tlh, tdh, trh)
+│   └── MPN.csv                     # Culturable Vibrio MPN/g assay data
+├── scripts/                        # Numbered analysis scripts (run in order)
+│   ├── 01_TileTemperatures.R       # Tile surface temperature ANOVA & Thermal Figure Panel A
+│   ├── 02_OysterTenperatures.R     # Oyster temperature LMMs, EMMs, & primary Thermal Figure assembly
+│   ├── 03_Microbiome.R             # qPCR LMMs, thermal mediation, & Vibrio Figure assembly
+│   ├── 04_Culturome.R              # Firth's penalized logistic regression for MPN saturation
+│   └── 05_StatsCollation.R         # Aggregates model outputs into summary tables
+└── output/                         # Generated figures, tables, and .rds objects
+    ├── figures/                    # High-resolution (600 dpi) TIFF manuscript figures
+    ├── tables/                     # Formatted CSV summary tables
+    └── rds/                        # Intermediate ggplot and stats objects
     
   
